@@ -17,7 +17,7 @@ metadata:
   name: config-kafka-sink-data-plane
   namespace: knative-eventing
   labels:
-    app.kubernetes.io/version: "20261125-b9f8d0f21"
+    app.kubernetes.io/version: "20261130-e561c6952"
   annotations:
     knative.dev/example-checksum: "a8ce4acb"
 data:
@@ -110,7 +110,7 @@ kind: ClusterRole
 metadata:
   name: knative-kafka-sink-data-plane
   labels:
-    app.kubernetes.io/version: "20261125-b9f8d0f21"
+    app.kubernetes.io/version: "20261130-e561c6952"
 rules:
   - apiGroups:
       - ""
@@ -151,7 +151,7 @@ metadata:
   name: knative-kafka-sink-data-plane
   namespace: knative-eventing
   labels:
-    app.kubernetes.io/version: "20261125-b9f8d0f21"
+    app.kubernetes.io/version: "20261130-e561c6952"
 
 ---
 # Copyright 2020 The Knative Authors
@@ -172,7 +172,7 @@ kind: ClusterRoleBinding
 metadata:
   name: knative-kafka-sink-data-plane
   labels:
-    app.kubernetes.io/version: "20261125-b9f8d0f21"
+    app.kubernetes.io/version: "20261130-e561c6952"
 subjects:
   - kind: ServiceAccount
     name: knative-kafka-sink-data-plane
@@ -203,7 +203,7 @@ metadata:
   namespace: knative-eventing
   labels:
     app: kafka-sink-receiver
-    app.kubernetes.io/version: "20261125-b9f8d0f21"
+    app.kubernetes.io/version: "20261130-e561c6952"
     app.kubernetes.io/component: kafka-sink-receiver
     app.kubernetes.io/name: knative-eventing
 spec:
@@ -215,7 +215,7 @@ spec:
       name: kafka-sink-receiver
       labels:
         app: kafka-sink-receiver
-        app.kubernetes.io/version: "20261125-b9f8d0f21"
+        app.kubernetes.io/version: "20261130-e561c6952"
         app.kubernetes.io/component: kafka-sink-receiver
         app.kubernetes.io/name: knative-eventing
     spec:
@@ -241,7 +241,7 @@ spec:
         runAsUser: 1001
       containers:
         - name: kafka-sink-receiver
-          image: gcr.io/knative-nightly/knative-kafka-broker-receiver-loom@sha256:0c9113b44910ed03523f6496445fe2190d41ec3ccc8bc6bc3ba29919ce1e6cf8
+          image: gcr.io/knative-nightly/knative-kafka-broker-receiver-loom@sha256:05be086722245584d1fb5f27c7d4476ec2f38cf5c32a2fa62caaaf6ce0aca842
           imagePullPolicy: IfNotPresent
           volumeMounts:
             - mountPath: /etc/config
@@ -376,7 +376,7 @@ metadata:
   namespace: knative-eventing
   labels:
     app: kafka-sink-receiver
-    app.kubernetes.io/version: "20261125-b9f8d0f21"
+    app.kubernetes.io/version: "20261130-e561c6952"
     app.kubernetes.io/component: kafka-sink-receiver
     app.kubernetes.io/name: knative-eventing
 spec:
