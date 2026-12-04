@@ -9,13 +9,13 @@ require (
 	google.golang.org/protobuf v1.36.12
 	istio.io/api v1.29.2-0.20260408155000-a0e4e1cbfcc5
 	istio.io/client-go v1.29.2
-	k8s.io/api v0.36.6
-	k8s.io/apimachinery v0.36.6
-	k8s.io/client-go v0.36.6
+	k8s.io/api v0.36.7
+	k8s.io/apimachinery v0.36.7
+	k8s.io/client-go v0.36.7
 	k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2
-	knative.dev/eventing v0.51.1-0.20261130024113-5e5475c34927
+	knative.dev/eventing v0.51.1-0.20261203143716-db0b85ac8fba
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
-	knative.dev/pkg v0.0.0-20261128164606-138f16908f04
+	knative.dev/pkg v0.0.0-20261130212613-b55b570322fe
 )
 
 require (
@@ -99,8 +99,8 @@ require (
 	google.golang.org/grpc v1.83.2 // indirect
 	gopkg.in/evanphx/json-patch.v4 v4.13.0 // indirect
 	gopkg.in/inf.v0 v0.9.1 // indirect
-	k8s.io/apiextensions-apiserver v0.36.6 // indirect
-	k8s.io/code-generator v0.36.6 // indirect
+	k8s.io/apiextensions-apiserver v0.36.7 // indirect
+	k8s.io/code-generator v0.36.7 // indirect
 	k8s.io/gengo/v2 v2.0.0-20250922181213-ec3ebc5fd46b // indirect
 	k8s.io/klog/v2 v2.140.0 // indirect
 	k8s.io/kube-openapi v0.0.0-20260317180543-43fb72c5454a // indirect
