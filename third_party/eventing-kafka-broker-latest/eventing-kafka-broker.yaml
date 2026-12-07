@@ -17,7 +17,7 @@ metadata:
   name: config-kafka-broker-data-plane
   namespace: knative-eventing
   labels:
-    app.kubernetes.io/version: "20261204-568b44855"
+    app.kubernetes.io/version: "20261207-37e612e5c"
   annotations:
     knative.dev/example-checksum: "57a32008"
 data:
@@ -197,7 +197,7 @@ kind: ClusterRole
 metadata:
   name: knative-kafka-broker-data-plane
   labels:
-    app.kubernetes.io/version: "20261204-568b44855"
+    app.kubernetes.io/version: "20261207-37e612e5c"
 rules:
   - apiGroups:
       - ""
@@ -244,7 +244,7 @@ metadata:
   name: knative-kafka-broker-data-plane
   namespace: knative-eventing
   labels:
-    app.kubernetes.io/version: "20261204-568b44855"
+    app.kubernetes.io/version: "20261207-37e612e5c"
 
 ---
 # Copyright 2020 The Knative Authors
@@ -265,7 +265,7 @@ kind: ClusterRoleBinding
 metadata:
   name: knative-kafka-broker-data-plane
   labels:
-    app.kubernetes.io/version: "20261204-568b44855"
+    app.kubernetes.io/version: "20261207-37e612e5c"
 subjects:
   - kind: ServiceAccount
     name: knative-kafka-broker-data-plane
@@ -296,7 +296,7 @@ metadata:
   namespace: knative-eventing
   labels:
     app: kafka-broker-dispatcher
-    app.kubernetes.io/version: "20261204-568b44855"
+    app.kubernetes.io/version: "20261207-37e612e5c"
     app.kubernetes.io/component: kafka-broker-dispatcher
     app.kubernetes.io/name: knative-eventing
 spec:
@@ -310,7 +310,7 @@ spec:
       name: kafka-broker-dispatcher
       labels:
         app: kafka-broker-dispatcher
-        app.kubernetes.io/version: "20261204-568b44855"
+        app.kubernetes.io/version: "20261207-37e612e5c"
         app.kubernetes.io/component: kafka-broker-dispatcher
         app.kubernetes.io/name: knative-eventing
         app.kubernetes.io/kind: kafka-dispatcher
@@ -337,7 +337,7 @@ spec:
         runAsUser: 1001
       containers:
         - name: kafka-broker-dispatcher
-          image: gcr.io/knative-nightly/knative-kafka-broker-dispatcher-loom@sha256:2b6f642266166f349a76e77f16aa482790e7356a13459cd90a9220a6f075af7a
+          image: gcr.io/knative-nightly/knative-kafka-broker-dispatcher-loom@sha256:a941ea7b0c20ebc330e673d1d56757b1a3e485683e2ba430bf048f94a3e2a707
           imagePullPolicy: IfNotPresent
           volumeMounts:
             - mountPath: /etc/config
@@ -473,7 +473,7 @@ metadata:
   namespace: knative-eventing
   labels:
     app: kafka-broker-receiver
-    app.kubernetes.io/version: "20261204-568b44855"
+    app.kubernetes.io/version: "20261207-37e612e5c"
     app.kubernetes.io/component: kafka-broker-receiver
     app.kubernetes.io/name: knative-eventing
 spec:
@@ -485,7 +485,7 @@ spec:
       name: kafka-broker-receiver
       labels:
         app: kafka-broker-receiver
-        app.kubernetes.io/version: "20261204-568b44855"
+        app.kubernetes.io/version: "20261207-37e612e5c"
         app.kubernetes.io/component: kafka-broker-receiver
         app.kubernetes.io/name: knative-eventing
     spec:
@@ -511,7 +511,7 @@ spec:
         runAsUser: 1001
       containers:
         - name: kafka-broker-receiver
-          image: gcr.io/knative-nightly/knative-kafka-broker-receiver-loom@sha256:05be086722245584d1fb5f27c7d4476ec2f38cf5c32a2fa62caaaf6ce0aca842
+          image: gcr.io/knative-nightly/knative-kafka-broker-receiver-loom@sha256:a527c0fd820a47eb30e3caa784e419443a8602ab0647cb48ad2527c2662d85d0
           imagePullPolicy: IfNotPresent
           volumeMounts:
             - mountPath: /etc/config
@@ -646,7 +646,7 @@ metadata:
   namespace: knative-eventing
   labels:
     app: kafka-broker-receiver
-    app.kubernetes.io/version: "20261204-568b44855"
+    app.kubernetes.io/version: "20261207-37e612e5c"
     app.kubernetes.io/component: kafka-broker-receiver
     app.kubernetes.io/name: knative-eventing
 spec:
