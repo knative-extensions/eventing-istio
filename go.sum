@@ -241,8 +241,8 @@ k8s.io/kube-openapi v0.0.0-20260317180543-43fb72c5454a h1:xCeOEAOoGYl2jnJoHkC3hk
 k8s.io/kube-openapi v0.0.0-20260317180543-43fb72c5454a/go.mod h1:uGBT7iTA6c6MvqUvSXIaYZo9ukscABYi2btjhvgKGZ0=
 k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2 h1:AZYQSJemyQB5eRxqcPky+/7EdBj0xi3g0ZcxxJ7vbWU=
 k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2/go.mod h1:xDxuJ0whA3d0I4mf/C4ppKHxXynQ+fxnkmQH0vTHnuk=
-knative.dev/eventing v0.51.1-0.20261203143716-db0b85ac8fba h1:pmVWgZ2hqLajeNbAdg+Rj8BYUe0yvpECaCvh43BUOd0=
-knative.dev/eventing v0.51.1-0.20261203143716-db0b85ac8fba/go.mod h1:DQV89KumXB0ageM91DPAN8UVdManG6zzlW1UMUa95kM=
+knative.dev/eventing v0.51.1-0.20261214095639-8b6461344bda h1:jP7Dq/nwLM5Acs88QIFBHGyEdUFWV4aEVnH9/MZ9/xs=
+knative.dev/eventing v0.51.1-0.20261214095639-8b6461344bda/go.mod h1:DQV89KumXB0ageM91DPAN8UVdManG6zzlW1UMUa95kM=
 knative.dev/hack v0.0.0-20261126142104-562bef61fc20 h1:55aJzNKyWEyc2wDlL2Ztg6rQDLXvjdKPEwRSo0dHZec=
 knative.dev/hack v0.0.0-20261126142104-562bef61fc20/go.mod h1:L5RzHgbvam0u8QFHfzCX6MKxu/a/gIGEdaRBqNiVbl0=
 knative.dev/pkg v0.0.0-20261130212613-b55b570322fe h1:bShNw4pLUDGBpU4EoclIptbW4m0Ds/HKaqxUlZWNZLQ=

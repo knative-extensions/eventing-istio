@@ -13,7 +13,7 @@ require (
 	k8s.io/apimachinery v0.36.7
 	k8s.io/client-go v0.36.7
 	k8s.io/utils v0.0.0-20260210185600-b8788abfbbc2
-	knative.dev/eventing v0.51.1-0.20261203143716-db0b85ac8fba
+	knative.dev/eventing v0.51.1-0.20261214095639-8b6461344bda
 	knative.dev/hack v0.0.0-20261126142104-562bef61fc20
 	knative.dev/pkg v0.0.0-20261130212613-b55b570322fe
 )
