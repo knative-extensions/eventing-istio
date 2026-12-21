@@ -1140,7 +1140,7 @@ k8s.io/utils/net
 k8s.io/utils/pointer
 k8s.io/utils/ptr
 k8s.io/utils/trace
-# knative.dev/eventing v0.51.1-0.20261214095639-8b6461344bda
+# knative.dev/eventing v0.51.1-0.20261221125108-4ec6fa4670dd
 ## explicit; go 1.26.0
 knative.dev/eventing/pkg/apis/feature
 # knative.dev/hack v0.0.0-20261126142104-562bef61fc20
